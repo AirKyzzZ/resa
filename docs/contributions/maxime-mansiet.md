@@ -26,6 +26,11 @@
 | Accessibilité                  | [#16](https://github.com/AirKyzzZ/resa/issues/16) | [#34](https://github.com/AirKyzzZ/resa/pull/34)                                                                                                                                    |
 | Mobile                         | [#17](https://github.com/AirKyzzZ/resa/issues/17) | [#35](https://github.com/AirKyzzZ/resa/pull/35)                                                                                                                                    |
 | DoR et DoD                     | [#18](https://github.com/AirKyzzZ/resa/issues/18) | [#36](https://github.com/AirKyzzZ/resa/pull/36)                                                                                                                                    |
+| Recherche avec `&` et `#`      | [#38](https://github.com/AirKyzzZ/resa/issues/38) | [#39](https://github.com/AirKyzzZ/resa/pull/39)                                                                                                                                    |
+| CI GitHub Actions              | [#40](https://github.com/AirKyzzZ/resa/issues/40) | [#41](https://github.com/AirKyzzZ/resa/pull/41)                                                                                                                                    |
+| eslint-plugin-security         | [#42](https://github.com/AirKyzzZ/resa/issues/42) | [#43](https://github.com/AirKyzzZ/resa/pull/43)                                                                                                                                    |
+| Origine CORS                   | [#44](https://github.com/AirKyzzZ/resa/issues/44) | [#45](https://github.com/AirKyzzZ/resa/pull/45)                                                                                                                                    |
+| SonarQube for IDE              | [#46](https://github.com/AirKyzzZ/resa/issues/46) | [#47](https://github.com/AirKyzzZ/resa/pull/47)                                                                                                                                    |
 
 ## Ce que j'ai fait
 
