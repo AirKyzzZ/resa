@@ -45,6 +45,24 @@ Lance la base (`docker compose up -d db`), puis `F5` (configuration « npm run d
 - **Linux, `permission denied` sur Docker** : `sudo usermod -aG docker $USER`, puis déconnecte-toi et reconnecte-toi.
 - **`Variables d'environnement manquantes`** au démarrage : compare ton `.env` avec `.env.example`.
 
+## Contribuer
+
+`npm install` active les hooks Git (Husky). Ensuite, pour chaque ticket :
+
+1. Pars de `main` à jour et crée une branche `type/numero-description`, par exemple `fix/14-chevauchement`.
+2. Écris tes messages au format [Conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/) : `type: description`. Le hook `commit-msg` refuse les autres.
+3. Ouvre une pull request par ticket, avec un titre au même format et `Closes #numero` dans la description.
+4. Une fois relue, la pull request est fusionnée en _squash merge_ : son titre devient le message de commit sur `main`.
+
+| Type       | Usage                                      |
+| ---------- | ------------------------------------------ |
+| `feat`     | nouvelle fonctionnalité                    |
+| `fix`      | correction de bug ou de faille             |
+| `docs`     | documentation                              |
+| `test`     | ajout ou correction de tests               |
+| `refactor` | changement de code sans effet visible      |
+| `chore`    | outillage, dépendances, configuration      |
+
 ## Équipe
 
 Nom de l'équipe : **Babarito**
