@@ -34,11 +34,15 @@
 
 ## Ce que j'ai fait
 
-À COMPLÉTER
+J'ai mis en place l'environnement du projet : l'application et PostgreSQL dans Docker Compose, la configuration sortie du code vers `.env` avec un `.env.example` partagé, et le ruleset GitHub qui protège `main`. On clone le dépôt, on copie `.env.example` et tout démarre en trois commandes.
+
+J'ai ensuite piloté les tickets de qualité, de sécurité, de métier et d'interface listés plus haut. Le code de ces tickets a été écrit en grande partie par un agent IA, je l'explique plus bas.
 
 ## Une difficulté et comment je l'ai résolue
 
-À COMPLÉTER
+La mise en place de SonarQube m'a posé problème. Je suis passé par l'extension SonarQube for IDE dans Cursor, et l'agent IA a lancé son moteur d'analyse en ligne de commande sur le projet. Pour être sûr qu'un résultat vide ne cachait pas une analyse en panne, un fichier contenant des erreurs connues a servi de témoin.
+
+L'analyse a trouvé cinq problèmes dans `src/` et `public/`, tous corrigés dans [#47](https://github.com/AirKyzzZ/resa/pull/47). Le plus utile : serveur coupé, la page restait vide sans rien expliquer. Elle affiche maintenant un message.
 
 ## Ce que j'ai appris
 
@@ -46,4 +50,8 @@
 
 ## Utilisation de l'IA
 
-À COMPLÉTER
+J'ai développé la plus grande partie du projet avec l'IA, en orchestration agentique avec Claude Code. L'agent a écrit l'essentiel du code, des tests et des descriptions de pull requests, et a mis en forme cette note à partir de mes réponses. Je fixais les objectifs et les règles, et je donnais mon accord avant les fusions.
+
+L'autre partie du travail est le cadre autour de l'agent, ce qu'on appelle le harness engineering : une branche et une pull request par ticket, des hooks qui bloquent un secret ou un message de commit invalide, des tests avant chaque push et une CI obligatoire sur `main`. Ces contrôles s'appliquent de la même façon au code de l'agent et au mien.
+
+Limite : je suis seul dans l'équipe, donc aucune autre personne n'a relu les pull requests avant leur fusion.
