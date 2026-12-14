@@ -1,31 +1,38 @@
 <!doctype html>
-<html>
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <title>Résa</title>
+    <title>Résa — réservation des salles du campus</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="header">
-      <img src="logo.svg" />
-      <span class="title">Résa</span>
-    </div>
-    <div class="container">
-      <div class="panel">
-        <div class="panel-title">Nouvelle réservation</div>
-        <select id="room"></select>
-        <input id="title" placeholder="Objet" />
-        <input id="start" type="datetime-local" />
-        <input id="end" type="datetime-local" />
-        <div class="btn">Réserver</div>
-        <div id="message"></div>
-      </div>
-      <div class="panel">
-        <div class="panel-title">Réservations</div>
-        <input id="q" placeholder="Rechercher..." />
-        <div id="bookings"></div>
-      </div>
-    </div>
+    <header class="header">
+      <img src="logo.svg" alt="" />
+      <h1 class="title">Résa</h1>
+    </header>
+    <main class="container">
+      <section class="panel" aria-labelledby="new-booking-title">
+        <h2 id="new-booking-title" class="panel-title">Nouvelle réservation</h2>
+        <form id="booking-form">
+          <label for="room">Salle</label>
+          <select id="room"></select>
+          <label for="title">Objet</label>
+          <input id="title" />
+          <label for="start">Début</label>
+          <input id="start" type="datetime-local" />
+          <label for="end">Fin</label>
+          <input id="end" type="datetime-local" />
+          <button class="btn" type="submit">Réserver</button>
+        </form>
+        <div id="message" role="status"></div>
+      </section>
+      <section class="panel" aria-labelledby="bookings-title">
+        <h2 id="bookings-title" class="panel-title">Réservations</h2>
+        <label for="q">Rechercher une réservation</label>
+        <input id="q" type="search" />
+        <ul id="bookings"></ul>
+      </section>
+    </main>
     <script src="app.js"></script>
   </body>
 </html>
