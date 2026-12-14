@@ -48,3 +48,5 @@ Lance la base (`docker compose up -d db`), puis `F5` (configuration « npm run d
 ## Équipe
 
 Nom de l'équipe : **Babarito**
+
+- Maxime (@AirKyzzZ)
