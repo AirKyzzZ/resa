@@ -23,7 +23,7 @@ function createBookingElement(booking) {
   when.className = "when";
   when.textContent = `${formatDate(booking.start_at)} → ${formatDate(booking.end_at)}`;
 
-  const element = document.createElement("div");
+  const element = document.createElement("li");
   element.className = "booking";
   element.append(summary, when);
   return element;
@@ -46,7 +46,8 @@ async function search() {
   render(await res.json());
 }
 
-async function book() {
+async function book(event) {
+  event.preventDefault();
   const body = {
     roomId: document.getElementById("room").value,
     title: document.getElementById("title").value,
@@ -65,8 +66,8 @@ async function book() {
   loadBookings();
 }
 
-document.querySelector(".btn").addEventListener("click", book);
-document.getElementById("q").addEventListener("keyup", search);
+document.getElementById("booking-form").addEventListener("submit", book);
+document.getElementById("q").addEventListener("input", search);
 
 loadRooms();
 loadBookings();
