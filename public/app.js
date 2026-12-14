@@ -63,11 +63,20 @@ async function book(event) {
   document.getElementById("message").textContent = res.ok
     ? "Réservation enregistrée"
     : data.error;
-  loadBookings();
+  await loadBookings();
 }
 
-document.getElementById("booking-form").addEventListener("submit", book);
-document.getElementById("q").addEventListener("input", search);
+function showServerError() {
+  document.getElementById("message").textContent =
+    "Le serveur ne répond pas. Recharge la page pour réessayer.";
+}
 
-loadRooms();
-loadBookings();
+document.getElementById("booking-form").addEventListener("submit", (event) => {
+  book(event).catch(showServerError);
+});
+document.getElementById("q").addEventListener("input", () => {
+  search().catch(showServerError);
+});
+
+loadRooms().catch(showServerError);
+loadBookings().catch(showServerError);

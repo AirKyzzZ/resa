@@ -85,6 +85,7 @@ button:focus-visible {
   font-size: 12px;
 }
 #message {
+  display: block;
   color: #8a004a;
   margin-top: 8px;
 }
