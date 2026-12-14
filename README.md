@@ -44,7 +44,7 @@ Lance la base (`docker compose up -d db`), puis `F5` (configuration « npm run d
 
 ## Dépannage
 
-- **Port déjà utilisé** (`port is already allocated`, `EADDRINUSE`) : change `PORT` ou `PGPORT` dans `.env`.
+- **Port déjà utilisé** (`port is already allocated`, `EADDRINUSE`) : change `PORT` ou `PGPORT` dans `.env`. Si tu changes `PORT`, change aussi `APP_ORIGIN`, la seule origine autorisée par CORS.
 - **Réinitialiser la base** : `docker compose down -v`, puis `docker compose up --build`. `db/init.sql` ne s'exécute que sur un volume vide, c'est aussi la marche à suivre après un changement de `PGPASSWORD` (sinon `password authentication failed`).
 - **Linux, `permission denied` sur Docker** : `sudo usermod -aG docker $USER`, puis déconnecte-toi et reconnecte-toi.
 - **`Variables d'environnement manquantes`** au démarrage : compare ton `.env` avec `.env.example`.
