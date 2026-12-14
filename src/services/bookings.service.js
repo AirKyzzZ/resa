@@ -21,19 +21,18 @@ function minutesOfDay(date) {
 }
 
 function overlaps(a, b) {
-  return (
-    (a.start >= b.start && a.start < b.end) ||
-    (a.end > b.start && a.end <= b.end)
-  );
+  return a.start < b.end && a.end > b.start;
+}
+
+function isWithinOpeningHours(date) {
+  const minutes = minutesOfDay(date);
+  return minutes >= OPENING_HOUR * 60 && minutes <= CLOSING_HOUR * 60;
 }
 
 function checkRules(booking, existing) {
   const start = toDate(booking.start);
   const end = toDate(booking.end);
-  if (
-    minutesOfDay(start) < OPENING_HOUR * 60 ||
-    minutesOfDay(end) > CLOSING_HOUR * 60
-  ) {
+  if (!isWithinOpeningHours(start) || !isWithinOpeningHours(end)) {
     throw new BookingRuleError(
       "La salle est fermée sur ce créneau (ouverture 8h–18h)",
     );
