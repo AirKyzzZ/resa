@@ -54,14 +54,14 @@ Lance la base (`docker compose up -d db`), puis `F5` (configuration « npm run d
 3. Ouvre une pull request par ticket, avec un titre au même format et `Closes #numero` dans la description.
 4. Une fois relue, la pull request est fusionnée en _squash merge_ : son titre devient le message de commit sur `main`.
 
-| Type       | Usage                                      |
-| ---------- | ------------------------------------------ |
-| `feat`     | nouvelle fonctionnalité                    |
-| `fix`      | correction de bug ou de faille             |
-| `docs`     | documentation                              |
-| `test`     | ajout ou correction de tests               |
-| `refactor` | changement de code sans effet visible      |
-| `chore`    | outillage, dépendances, configuration      |
+| Type       | Usage                                 |
+| ---------- | ------------------------------------- |
+| `feat`     | nouvelle fonctionnalité               |
+| `fix`      | correction de bug ou de faille        |
+| `docs`     | documentation                         |
+| `test`     | ajout ou correction de tests          |
+| `refactor` | changement de code sans effet visible |
+| `chore`    | outillage, dépendances, configuration |
 
 ## Équipe
 
