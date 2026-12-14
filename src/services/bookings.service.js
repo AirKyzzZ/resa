@@ -5,7 +5,7 @@ const roomsRepository = require("../repositories/rooms.repository");
 const OPENING_HOUR = 8;
 const CLOSING_HOUR = 18;
 const MAX_DURATION_MS = 4 * 60 * 60 * 1000;
-const DATE_FORMAT = /^[1-9]\d{3}-\d{2}-(\d{2})[T ]\d{2}:\d{2}(:\d{2})?$/;
+const DATE_FORMAT = /^[1-9]\d{3}-\d{2}-(\d{2})[T ]\d{2}:\d{2}(:\d\d)?$/;
 
 class BookingRuleError extends Error {
   constructor(message, status = 400) {
