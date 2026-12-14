@@ -21,13 +21,16 @@ body {
   margin: 0 0 0 8px;
 }
 .container {
-  width: 960px;
+  max-width: 960px;
   margin: 20px auto;
+  padding: 0 20px;
   display: flex;
   gap: 20px;
 }
 .panel {
   flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
   border: 1px solid #eee;
   padding: 16px;
 }
@@ -84,4 +87,10 @@ button:focus-visible {
 #message {
   color: #8a004a;
   margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
 }
