@@ -25,6 +25,7 @@ Une section par version, construite à partir des [Conventional Commits](https:/
 - paramétrer la recherche de réservations (injection SQL) ([#29](https://github.com/AirKyzzZ/resa/pull/29))
 - afficher les titres de réservation comme du texte (XSS) ([#30](https://github.com/AirKyzzZ/resa/pull/30))
 - durcir les en-têtes HTTP et la gestion des erreurs ([#31](https://github.com/AirKyzzZ/resa/pull/31))
+- autoriser une seule origine CORS avec `APP_ORIGIN` ([#45](https://github.com/AirKyzzZ/resa/pull/45))
 
 ### Documentation (`docs`)
 
@@ -42,3 +43,4 @@ Une section par version, construite à partir des [Conventional Commits](https:/
 - linter et formater les fichiers indexés ([#26](https://github.com/AirKyzzZ/resa/pull/26))
 - bloquer les secrets au commit ([#27](https://github.com/AirKyzzZ/resa/pull/27))
 - vérifier les pull requests avec GitHub Actions ([#41](https://github.com/AirKyzzZ/resa/pull/41))
+- détecter les motifs dangereux avec eslint-plugin-security ([#43](https://github.com/AirKyzzZ/resa/pull/43))
