@@ -51,7 +51,7 @@ Lance la base (`docker compose up -d db`), puis `F5` (configuration « npm run d
 
 ## Contribuer
 
-`npm install` active les hooks Git (Husky). Ensuite, pour chaque ticket :
+`npm install` active les hooks Git (Husky). Un ticket commence quand il respecte la [Definition of Ready](docs/definition-of-ready.md) et il est terminé quand il respecte la [Definition of Done](docs/definition-of-done.md). Pour chaque ticket :
 
 1. Pars de `main` à jour et crée une branche `type/numero-description`, par exemple `fix/14-chevauchement`.
 2. Écris tes messages au format [Conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/) : `type: description`. Le hook `commit-msg` refuse les autres.
