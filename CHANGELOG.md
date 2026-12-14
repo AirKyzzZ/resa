@@ -16,6 +16,7 @@ Une section par version, construite à partir des [Conventional Commits](https:/
 
 - refuser les réservations qui englobent un créneau existant ([#32](https://github.com/AirKyzzZ/resa/pull/32))
 - valider les réservations avant de les enregistrer ([#33](https://github.com/AirKyzzZ/resa/pull/33))
+- encoder la saisie dans l'URL de recherche ([#39](https://github.com/AirKyzzZ/resa/pull/39))
 
 ### Sécurité (`fix`)
 
@@ -40,3 +41,4 @@ Une section par version, construite à partir des [Conventional Commits](https:/
 - valider les messages de commit ([#25](https://github.com/AirKyzzZ/resa/pull/25))
 - linter et formater les fichiers indexés ([#26](https://github.com/AirKyzzZ/resa/pull/26))
 - bloquer les secrets au commit ([#27](https://github.com/AirKyzzZ/resa/pull/27))
+- vérifier les pull requests avec GitHub Actions ([#41](https://github.com/AirKyzzZ/resa/pull/41))
