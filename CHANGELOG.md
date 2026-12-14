@@ -17,6 +17,7 @@ Une section par version, construite à partir des [Conventional Commits](https:/
 - refuser les réservations qui englobent un créneau existant ([#32](https://github.com/AirKyzzZ/resa/pull/32))
 - valider les réservations avant de les enregistrer ([#33](https://github.com/AirKyzzZ/resa/pull/33))
 - encoder la saisie dans l'URL de recherche ([#39](https://github.com/AirKyzzZ/resa/pull/39))
+- prévenir quand le serveur ne répond pas ([#47](https://github.com/AirKyzzZ/resa/pull/47))
 
 ### Sécurité (`fix`)
 
