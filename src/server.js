@@ -1,6 +1,7 @@
 require("dotenv").config();
 
 const REQUIRED_ENV = ["PGHOST", "PGUSER", "PGPASSWORD", "PGDATABASE"];
+// eslint-disable-next-line security/detect-object-injection -- noms fixés dans REQUIRED_ENV
 const missingEnv = REQUIRED_ENV.filter((name) => !process.env[name]);
 
 if (missingEnv.length > 0) {

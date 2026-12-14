@@ -13,7 +13,7 @@
     "test": "jest",
     "doctor": "node scripts/doctor.mjs",
     "prepare": "husky",
-    "lint": "eslint .",
+    "lint": "eslint --max-warnings 0 .",
     "format": "prettier --write ."
   },
   "dependencies": {
@@ -30,6 +30,7 @@
     "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-security": "^4.2.1",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
@@ -39,7 +40,7 @@
   },
   "lint-staged": {
     "*.{js,mjs}": [
-      "eslint --fix",
+      "eslint --fix --max-warnings 0",
       "prettier --write"
     ],
     "*.{json,md,css,html,yml,yaml}": "prettier --write",
