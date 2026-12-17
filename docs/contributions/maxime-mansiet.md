@@ -46,7 +46,11 @@ L'analyse a trouvé cinq problèmes dans `src/` et `public/`, tous corrigés dan
 
 ## Ce que j'ai appris
 
-À COMPLÉTER
+Un outil qui ne signale rien ne prouve rien. Avec SonarQube, j'ai d'abord vérifié sur un fichier témoin que l'analyse fonctionnait avant de faire confiance à un résultat vide.
+
+« Terminé » se définit avant de commencer. La Definition of Ready et la Definition of Done m'ont appris qu'un ticket est fini quand ses critères sont remplis, pas quand le code a l'air de marcher.
+
+Les failles sont souvent dans le code existant. L'injection SQL, le XSS et les dépendances vulnérables étaient déjà dans le projet de départ. Les corriger avec des requêtes paramétrées, `textContent` et `npm audit` m'a appris à les repérer.
 
 ## Utilisation de l'IA
 
