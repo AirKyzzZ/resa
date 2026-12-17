@@ -56,6 +56,6 @@ Les failles sont souvent dans le code existant. L'injection SQL, le XSS et les d
 
 J'ai développé la plus grande partie du projet avec l'IA, en orchestration agentique avec Claude Code. L'agent a écrit l'essentiel du code, des tests et des descriptions de pull requests, et a mis en forme cette note à partir de mes réponses. Je fixais les objectifs et les règles, et je donnais mon accord avant les fusions.
 
-L'autre partie du travail est le cadre autour de l'agent, ce qu'on appelle le harness engineering : une branche et une pull request par ticket, des hooks qui bloquent un secret ou un message de commit invalide, des tests avant chaque push et une CI obligatoire sur `main`. Ces contrôles s'appliquent de la même façon au code de l'agent et au mien.
+L'autre partie du travail est le cadre autour de l'agent, ce qu'on appelle le harness engineering : une branche et une pull request par ticket dès que `main` a été protégée (les tickets #1 à #5 ont été commités directement avant), des hooks qui bloquent un secret ou un message de commit invalide, des tests avant chaque push et une CI obligatoire sur `main`. Ces contrôles s'appliquent de la même façon au code de l'agent et au mien.
 
 Limite : je suis seul dans l'équipe, donc aucune autre personne n'a relu les pull requests avant leur fusion.
