@@ -2,7 +2,7 @@
 
 Une section par version, construite à partir des [Conventional Commits](https://www.conventionalcommits.org/fr/v1.0.0/). Les numéros suivent le [versionnage sémantique](https://semver.org/lang/fr/).
 
-## [1.0.0](https://github.com/AirKyzzZ/resa/releases/tag/v1.0.0) — 2026-12-14
+## [1.0.0](https://github.com/AirKyzzZ/resa/releases/tag/v1.0.0) — 2026-12-17
 
 ### Fonctionnalités (`feat`)
 
@@ -33,6 +33,7 @@ Une section par version, construite à partir des [Conventional Commits](https:/
 - README démarrer en 3 commandes ([307a170](https://github.com/AirKyzzZ/resa/commit/307a170))
 - présenter l'équipe ([#23](https://github.com/AirKyzzZ/resa/pull/23)) ([#24](https://github.com/AirKyzzZ/resa/pull/24))
 - rédiger la Definition of Ready et la Definition of Done ([#36](https://github.com/AirKyzzZ/resa/pull/36))
+- rédiger les notes de contribution ([#48](https://github.com/AirKyzzZ/resa/pull/48))
 
 ### Outillage (`chore`)
 
